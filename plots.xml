@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<plots>
+  <plot id="1" filename="geometry" color_by="material" type="slice" basis="xy">
+    <pixels>1000 1000</pixels>
+    <origin>0.0 0.0 0.0</origin>
+    <width>1.5 1.5</width>
+  </plot>
+</plots>
